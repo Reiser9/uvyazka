@@ -1,0 +1,170 @@
+.sidebar{
+    width: 100%;
+    max-width: 260px;
+    height: 100%;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 40px;
+    background: var(--bgColor);
+    padding: 2rem 0;
+}
+
+.sidebar__logo--inner{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.sidebar__logo{
+    width: 100%;
+    max-width: 125px;
+}
+
+.sidebar__items{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.sidebar__item{
+    width: 100%;
+    padding: 1rem 2rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--textColor);
+    font-size: 1.6rem;
+    font-weight: 700;
+    cursor: grab;
+}
+
+.sidebar__item svg{
+    width: 24px;
+}
+
+.sidebar__bottom{
+    width: 100%;
+    margin-top: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 0rem 2rem;
+}
+
+@media (any-hover: hover) {
+    .sidebar__item:hover{
+        color: var(--mainColor);
+        background: var(--lighten);
+    }
+}
+
+#importDiagram{
+    display: none;
+}
+
+.pipesItems{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+    max-height: 300px;
+    overflow-y: auto;
+    padding-right: 1rem;
+}
+
+.pipesItems::-webkit-scrollbar{
+    width: 4px;
+}
+
+.pipesItems::-webkit-scrollbar-thumb{
+    background: var(--mainColor);
+    border-radius: 50px;
+}
+
+.pipesItem{
+    width: 100%;
+    font-size: 1.6rem;
+    font-weight: 500;
+    border-radius: 6px;
+    background: #f5f7fa;
+    padding: 0.8rem 1.2rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.pipesItem span{
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--lighten);
+    color: var(--mainColor);
+    font-weight: 700;
+    font-size: 1.3rem;
+}
+
+.sidebarSolutionLogButton{
+    width: 100%;
+    text-align: center;
+    padding: .8rem 0;
+    color: var(--mainColor);
+    background: none;
+    margin: 0;
+    border: none;
+    outline: none;
+}
+
+@media (any-hover: hover) {
+    .sidebarSolutionLogButton{
+        cursor: pointer;
+    }
+}
+
+.solutionLog, .solutionLogItem, .solutionLogText{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 40px;
+}
+
+.solutionLogItem{
+    gap: 12px;
+}
+
+.solutionLogText{
+    gap: 4px;
+}
+
+.solutionLogText p span{
+    font-weight: 700;
+}
+
+.solutionLogItemTitle{
+    font-size: 1.8rem;
+    font-weight: 700;
+}
+
+.solutionLogTable{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.solutionLogTable td, .solutionLogTable th{
+    text-align: center;
+    border: 1px solid var(--mainColor);
+    padding: 0.4rem 0;
+    max-width: 160px;
+}
+
+.solutionLogTable td{
+    font-weight: 500;
+}

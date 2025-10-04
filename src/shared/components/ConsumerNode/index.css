@@ -1,0 +1,97 @@
+.nodeItem {
+    background: #fff;
+    border-radius: 5px;
+    border: 1px solid #1c1c1c;
+    font-size: 1.2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    min-width: 160px;
+    transition: border .2s linear, opacity .2s linear;
+}
+
+.nodeItem.valid{
+    border: 1px solid var(--success);
+}
+
+.nodeItem.invalid{
+    border: 1px solid var(--error);
+    opacity: 0.7;
+}
+
+.selected .nodeItem{
+    border: 1px solid var(--mainColor);
+}
+
+.nodeItemName {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.nodeItemName svg {
+    width: 16px;
+}
+
+.nodeItemPoints {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    position: relative;
+}
+
+.nodeItemPoint {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 0.4rem .6rem;
+}
+
+.nodeItemPointName,
+.nodeItemPointValue {
+    font-size: 1.1rem;
+}
+
+.nodeItemPointValue {
+    font-weight: 700;
+    color: var(--mainColor);
+}
+
+.customHandle {
+    width: 100%;
+    height: 100%;
+    background: blue;
+    position: absolute;
+    top: 0;
+    left: 0;
+    border-radius: 0;
+    transform: none;
+    border: none;
+    opacity: 0;
+}
+
+.nodeItemWrapper{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+    padding: 0.6rem;
+    background: #007cee10;
+    border-radius: 4px 4px 0 0;
+}
+
+.nodeItemGrab{
+    width: 16px;
+    display: flex;
+    flex-shrink: 0;
+}
+
+.nodeItemGrab svg{
+    width: 100%;
+    flex-shrink: 0;
+}

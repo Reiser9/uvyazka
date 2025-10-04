@@ -1,0 +1,31 @@
+.pipeEdgeLabel{
+    position: absolute;
+    background: var(--mainColor);
+    color: #fff;
+    padding: 0.4rem 0.8rem;
+    border-radius: 2px;
+    font-size: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+    pointer-events: all;
+    cursor: pointer;
+}
+
+.pipeEdgeLabel p{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    justify-content: space-between;
+}
+
+.react-flow__edge-path{
+    opacity: 0.3;
+    transition: opacity .2s linear;
+}
+
+.selected path{
+    opacity: 1;
+}
